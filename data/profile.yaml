@@ -33,8 +33,8 @@ contact:
 # Shared headline metrics. `saudi_extra` is appended only on the residency variant.
 metrics:
   shared:
-    - {value: "26 / 11", label: "Patents Granted / Pending"}
-    - {value: "8 + ~50", label: "Journal & Conference Papers"}
+    - {value: "31 / 14", label: "US Patents Granted / Pending"}
+    - {value: "8 + 66", label: "Journal & Conference Papers"}
     - {value: "444", label: "Citations (Google Scholar)"}
     - {value: "21", label: "Works as First / Lead Author"}
     - {value: "2", label: "First Industrial Deployments"}
@@ -112,7 +112,7 @@ variants:
       in the Kingdom continuously since 2009 (KAUST, then Saudi Aramco's Upstream Advanced Research
       Center). Co-led the physics, modelling and field-execution work that carried laser perforation and
       descaling from laboratory concept to the petroleum industry's **first industrial deployments** —
-      homegrown technology protected by **26 granted patents across eight jurisdictions** (11 pending).
+      homegrown technology protected by **31 granted US patents**, with family grants in other jurisdictions (14 US applications pending).
       Brings international collaborations (University of Southampton hollow-core fibre; KAUST
       photocatalysis) into industrial application inside Saudi Arabia, and opened research lines in
       hydrogen-sulfide valorisation and photonic/ML sensing aligned with the Kingdom's
@@ -323,12 +323,12 @@ leadership:
 portfolio_totals:
   # Used in the Extended CV's companion-document blurb.
   journal_articles: 8
-  industry_articles: 4
-  conference_papers: "~50"
-  preprints: 2
+  industry_articles: 6
+  conference_papers: 66
+  preprints: 3
   thesis: 1
-  patents_granted: 26
-  patents_pending: 11
+  patents_granted: 31
+  patents_pending: 14
   citations: 444
   h_index: 11
   i10_index: 10
