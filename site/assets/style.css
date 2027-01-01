@@ -28,14 +28,16 @@ html, body{
   color: var(--ink);
   font-family: var(--sans);
   font-size: 9.1pt;
-  line-height: 1.34;
+  line-height: 1.31;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
+@page{ size: A4; margin: 10mm; }
+
 .page{
-  width: 8.5in;
-  min-height: 11in;
+  width: 210mm;
+  min-height: 297mm;
   margin: 0 auto;
   position: relative;
   background: var(--paper);
@@ -59,7 +61,7 @@ html, body{
 .name{
   font-family: var(--serif);
   font-weight: 700;
-  font-size: 19.5pt;
+  font-size: 17pt;
   letter-spacing: 0.2pt;
   color: var(--ink);
   margin: 0 0 3pt 0;
@@ -223,7 +225,7 @@ h3.sub{
 .entry:last-child{ margin-bottom: 0; }
 .entry .meta{ break-after: avoid; page-break-after: avoid; }
 
-.pub, .pat, .edu-item, .award-list li{ break-inside: avoid; page-break-inside: avoid; }
+.pub, .pat, .edu-item, .award-list li, .skill-cat{ break-inside: avoid; page-break-inside: avoid; }
 h2.sec{ break-after: avoid; page-break-after: avoid; }
 h3.sub{ break-after: avoid; page-break-after: avoid; }
 .callout{ break-inside: avoid; page-break-inside: avoid; }
@@ -310,7 +312,7 @@ ul.tight li{ margin-bottom: 1.5pt; }
 .award-list .yr{ font-weight:700; color:var(--ink); }
 
 .footnote{
-  padding: 6pt 0.62in 10pt 0.62in;
+  padding: 5pt 0.62in 2pt 0.62in;
   font-size: 7pt;
   color: var(--muted);
   border-top: 0.75pt solid var(--line);

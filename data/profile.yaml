@@ -16,7 +16,7 @@ identity:
   surname: San Román Alerigi
   suffix: PhD
   role: "Applied Physicist & R&D Lead — Photonics and High-Power Laser Systems"
-  org_line: "Upstream Advanced Research Center, Saudi Aramco"
+  org_line: "Upstream Advanced Research Center (UARC), Saudi Aramco"
 
 contact:
   location: "Al-Khobar, Saudi Arabia"
@@ -36,7 +36,7 @@ metrics:
     - {value: "31 / 14", label: "US Patents Granted / Pending"}
     - {value: "8 + 66", label: "Journal & Conference Papers"}
     - {value: "444", label: "Citations (Google Scholar)"}
-    - {value: "21", label: "Works as First / Lead Author"}
+    - {value: "27", label: "Papers as First Author"}
     - {value: "2", label: "First Industrial Deployments"}
   saudi_extra:
     - {value: "17", label: "Years Resident in KSA"}
@@ -74,11 +74,11 @@ toolkit:
 
 education:
   - degree: "PhD, Electrical Engineering (Photonics)"
-    institution: "KAUST, Saudi Arabia"
+    institution: "KAUST, Saudi Arabia — founding class"
     dates: "2011 – 2014"
     detail: "Thesis: *Exploring Heterogeneous and Time-Varying Materials for Photonic Applications, Towards Solutions for the Manipulation and Confinement of Light*"
   - degree: "M.S., Electrical Engineering (Photonics)"
-    institution: "KAUST, Saudi Arabia — Founding cohort"
+    institution: "KAUST, Saudi Arabia — founding class"
     dates: "2009 – 2010"
     detail: ""
   - degree: "Licenciatura (B.S.), Physics"
@@ -99,8 +99,8 @@ variants:
       deployed industrial technology.** Co-leads Saudi Aramco's high-power laser programme, carried
       from first-principles modelling of laser–rock interaction through to the petroleum industry's
       **first industrial laser perforation and flowline-descaling field deployments**. Holds a patent
-      portfolio of **26 granted inventions across eight jurisdictions** (11 pending), with sole or lead
-      inventorship on ten, spanning laser downhole tools, hollow-core optical fibre, photonic/ML
+      portfolio of **31 granted US patents** with family grants in other jurisdictions (14 US applications
+      pending), as sole or first-named inventor on 16, spanning laser downhole tools, hollow-core optical fibre, photonic/ML
       sensing, and hydrogen-sulfide-to-hydrogen valorisation.
     footnote: "Résumé (International) · Full publication and patent record available in the accompanying Extended CV."
 
@@ -132,7 +132,7 @@ career_arc:
       and chalcogenide-glass material engineering. Thesis: *Exploring Heterogeneous and Time-Varying
       Materials for Photonic Applications, Towards Solutions for the Manipulation and Confinement of
       Light* (KAUST, 2014).
-  - phase: "Phase II — Applied laser–matter interaction (Saudi Aramco, 2015–2019)"
+  - phase: "Phase II — Applied laser–matter interaction (Saudi Aramco, 2014–2019)"
     text: >
       Transition from theory to industrial application: numerical modelling of laser–rock and
       electromagnetic–rock interaction, thermal/geomechanical coupling, and the early laser-perforation
@@ -216,9 +216,9 @@ achievement_clusters:
 # Professional experience — shared across all three documents.
 # -----------------------------------------------------------------------
 experience:
-  - title: "Applied Physicist — Co-PI, High-Power Laser Programme"
-    dates: "2015 – Present"
-    org: "Upstream Advanced Research Center, Saudi Aramco, Dhahran, KSA"
+  - title: "Research Science Specialist — Co-PI, High-Power Laser Programme"
+    dates: "Dec. 2014 – Present"
+    org: "Upstream Advanced Research Center (UARC), Petroleum Engineering & Development, Saudi Aramco, Dhahran, KSA"
     # `callout` and `bullets` left blank here: the résumé template pulls
     # them from achievement_clusters[0].resume_callout / resume_bullets
     # so the two stay in sync. The Extended CV instead links to the full
@@ -317,7 +317,7 @@ leadership:
     dates: "2014"
     org: "King Abdullah University of Science and Technology"
   - title: "President, KAUST KSA Alumni Chapter"
-    dates: "2015"
+    dates: "2015–2016"
     org: "King Abdullah University of Science and Technology"
 
 portfolio_totals:

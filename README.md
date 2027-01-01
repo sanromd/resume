@@ -129,6 +129,8 @@ binary for the PDF step — the script points at
 `/opt/pw-browsers/chromium-1194/chrome-linux/chrome`; edit the `CHROMIUM`
 constant at the top of `tools/build_cv.py` if yours lives elsewhere.
 
+If no Chromium is found at `CHROMIUM`, the PDF step uses WeasyPrint instead (`pip install weasyprint`). Pages are A4 (`@page` in `site/assets/style.css`).
+
 ## How it fits together
 
 ```
