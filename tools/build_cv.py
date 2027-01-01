@@ -199,6 +199,11 @@ def build_env():
 
 
 def render_pdf(html_path: Path, pdf_path: Path):
+    if not Path(CHROMIUM).exists():
+        # No Chromium at CHROMIUM: fall back to WeasyPrint (pip install weasyprint).
+        import weasyprint
+        weasyprint.HTML(filename=str(html_path)).write_pdf(str(pdf_path))
+        return
     cmd = [
         CHROMIUM, "--headless", "--disable-gpu", "--no-sandbox",
         "--no-pdf-header-footer", f"--print-to-pdf={pdf_path}", f"file://{html_path}",
